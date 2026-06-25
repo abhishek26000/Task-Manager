@@ -1,0 +1,62 @@
+[
+  {
+    "model": "tasks.task",
+    "pk": 1,
+    "fields": {
+      "title": "Set up project repository",
+      "description": "Initialize Git repo and push the initial commit.",
+      "status": "done",
+      "created_at": "2026-06-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "tasks.task",
+    "pk": 2,
+    "fields": {
+      "title": "Design database schema",
+      "description": "Define the Task model fields and relationships.",
+      "status": "done",
+      "created_at": "2026-06-02T09:00:00Z"
+    }
+  },
+  {
+    "model": "tasks.task",
+    "pk": 3,
+    "fields": {
+      "title": "Build REST API endpoints",
+      "description": "Implement list, create, retrieve and update endpoints.",
+      "status": "in_progress",
+      "created_at": "2026-06-03T09:00:00Z"
+    }
+  },
+  {
+    "model": "tasks.task",
+    "pk": 4,
+    "fields": {
+      "title": "Build React frontend",
+      "description": "Create the form, task list and status filter UI.",
+      "status": "in_progress",
+      "created_at": "2026-06-04T09:00:00Z"
+    }
+  },
+  {
+    "model": "tasks.task",
+    "pk": 5,
+    "fields": {
+      "title": "Write README documentation",
+      "description": "Document setup steps for backend and frontend.",
+      "status": "pending",
+      "created_at": "2026-06-05T09:00:00Z"
+    }
+  },
+  {
+    "model": "tasks.task",
+    "pk": 6,
+    "fields": {
+      "title": "Add automated tests",
+      "description": "",
+      "status": "pending",
+      "created_at": "2026-06-06T09:00:00Z"
+    }
+  }
+]
